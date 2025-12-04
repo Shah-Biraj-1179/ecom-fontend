@@ -1,0 +1,242 @@
+/* Basic reset */
+
+:root {
+  --bg: #f7f7fb;
+  --card: #fff;
+  --text: #111;
+  --primary: #0b84ff;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1724;
+  --card: #071126;
+  --text: #e6eef9;
+  --primary: #4fb3ff;
+}
+
+body { background: var(--bg); color: var(--text); }
+.card { background: var(--card); }
+.btn.add { background: var(--primary); color: white; }
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f7f7fb;
+    color: #111;
+}
+
+/* Header */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.site-header h1 {
+    font-size: 1.4rem;
+    color: #222;
+}
+
+.cart-btn button {
+    padding: 0.45rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Products grid */
+main {
+    padding: 1.2rem;
+    flex: 1 0 auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(22, 22, 22, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.card h3 {
+    font-size: 1rem;
+    margin-top: 0.2rem;
+}
+
+.card .price {
+    font-weight: 700;
+    margin-top: auto;
+}
+
+/* Buttons */
+.btn {
+    padding: 0.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add {
+    background: #0b84ff;
+    color: #fff;
+}
+
+/* Cart panel */
+.cart-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    width: 340px;
+    transform: translateX(110%);
+    transition: transform .25s ease;
+    background: #fff;
+    box-shadow: -6px 0 20px rgba(0, 0, 0, 0.08);
+    padding: 1rem;
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.cart-panel.open {
+    transform: translateX(0);
+}
+
+.cart-items {
+    list-style: none;
+    overflow: auto;
+    flex: 1 1 auto;
+    padding-right: 0.5rem;
+}
+
+.cart-item {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.cart-item img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.qty {
+    display: flex;
+    gap: 0.3rem;
+    align-items: center;
+}
+
+/* Summary */
+.cart-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.6rem;
+}
+
+/* Checkout modal */
+.checkout-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 50;
+}
+
+.checkout-modal.open {
+    display: flex;
+}
+
+.checkout-card {
+    background: #fff;
+    padding: 1rem;
+    width: 320px;
+    border-radius: 8px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.12);
+}
+
+.checkout-card label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.checkout-card input,
+.checkout-card textarea {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.25rem;
+    margin-bottom: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* Close button */
+.close {
+    background: transparent;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    position: absolute;
+    right: 8px;
+    top: 8px;
+}
+
+/* Footer */
+.site-footer {
+    padding: 0.8rem;
+    text-align: center;
+    background: transparent;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.nav a, .nav button {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}

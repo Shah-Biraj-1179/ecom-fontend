@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prime Basket</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="history.html">Purchase History</a>
+      <a href="login.html" id="auth-link">Login</a>
+      <button id="open-cart">Cart (<span id="cart-count">0</span>)</button>
+      <button id="toggle-dark">🌙</button>
+      <button onclick="window.location.href='logout.html'">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to Prime Basket</h1>
+      <p>Find the best smartwatches, audio and more.</p>
+      <a class="btn" href="products.html">Browse Products</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for learning. No real payments.</p>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

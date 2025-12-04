@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/></head>
+<body>
+  <header class="site-header">
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="history.html">Purchase History</a>
+      <a href="login.html" id="auth-link">Login</a>
+      <button id="open-cart">Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="product-detail">
+    <div id="p-name"></div>
+    <img id="p-img" alt="product" />
+    <p id="p-desc"></p>
+    <p>Price: ₹<span id="p-price"></span></p>
+    <p>Rating: <span id="p-rating"></span> ⭐</p>
+    <p>Colors: <span id="p-colors"></span></p>
+    <p>Status: <span id="p-stock"></span></p>
+
+    <div>
+      <select id="select-color"></select>
+      <input id="select-qty" type="number" min="1" value="1" />
+      <button id="add-cart">Add to Cart</button>
+      <button id="toggle-wishlist">♡ Wishlist</button>
+    </div>
+  </main>
+
+  <script type="module" src="product.js"></script>
+</body>
+</html>
